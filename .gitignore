@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+*.env
+.env.local
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.next/
+.turbo/
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+*.pem
+*.key
+secrets/
+.env*
+!.env.example
+
+# Database
+*.sqlite3
+*.db
